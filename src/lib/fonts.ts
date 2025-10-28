@@ -1,0 +1,23 @@
+import {
+  Space_Mono as Code,
+  Bebas_Neue as Display,
+  Questrial as Text,
+} from "next/font/google";
+
+export const display = Display({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--display-family",
+});
+
+export const text = Text({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--text-family",
+});
+
+export const code = Code({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--code-family",
+});
